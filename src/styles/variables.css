@@ -1,0 +1,18 @@
+:root {
+  /* Colores */
+  --primary: #f7a8c8;
+  --primary-light: #ffe4ee;
+  --secondary: #ffffff;
+  --text-dark: #6a4b57;
+  --background: #fff9fc;
+
+  /* Sombras */
+  --shadow-soft: 0 6px 20px rgba(0,0,0,0.10);
+
+  /* Bordes */
+  --radius: 20px;
+
+  /* Tipografías */
+  --font-title: "Playfair Display", serif;
+  --font-body: "Poppins", sans-serif;
+}

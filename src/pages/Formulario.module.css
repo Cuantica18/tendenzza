@@ -1,0 +1,59 @@
+.reserva {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.titulo {
+  font-size: 2.2rem;
+  color: #5a3e36;
+  margin-bottom: 3rem;
+}
+
+.formulario {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem 3rem;
+  margin-bottom: 3rem;
+}
+
+.grupo {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.grupo label {
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: #333;
+}
+
+.grupo input,
+.grupo select {
+  padding: 0.8rem;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+}
+
+.boton {
+  grid-column: 1 / -1;
+  margin: 2rem auto 0;
+  padding: 1rem 3rem;
+  border-radius: 25px;
+  border: none;
+  background-color: #ffb6d9;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.boton:hover {
+  background-color: #ffa6cf;
+}
+
+.mensaje {
+  font-size: 0.9rem;
+  color: #555;
+}

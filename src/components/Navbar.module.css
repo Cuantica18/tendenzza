@@ -1,0 +1,97 @@
+/* navbar */
+.navbar{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  z-index:1000;
+  backdrop-filter:blur(10px);
+  background:rgba(255, 255, 255, 0.4);
+  transition:background 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Al scrollear */
+.scrolled{
+  background:rgba(255,255,255,0.95);
+  box-shadow:var(--shadow);
+}
+
+/* container */
+.container{
+  max-width:1200px;
+  margin:0 auto;
+  padding:14px 24px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+/* tendenzza */
+.logo{
+  font-family:"Playfair Display", serif;
+  font-size:1.8rem;
+  font-weight:700;
+  color:var(--dark);
+}
+
+/* enlaces */
+.links{
+  list-style:none;
+  display:flex;
+  gap:28px;
+  margin:0;
+  padding:0;
+ 
+}
+
+.links a{
+  text-decoration:none;
+  font-size:0.95rem;
+  font-weight:500;
+  color:var(--dark);
+  position:relative;
+  transition:color 0.3s ease;
+}
+
+.links a::after{
+  content:"";
+  position:absolute;
+  bottom:-4px;
+  left:0;
+  width:0;
+  height:2px;
+  background:var(--rose);
+  transition:width 0.3s ease;
+}
+/* li */
+.elementos {
+  padding: 6px 12px;
+  border-radius: 8px;
+  transition:
+    background-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+
+.elementos:hover {
+  background: rgba(236, 72, 153, 0.12); 
+  transform: translateY(-1px);
+}
+
+/* links */
+.links a {
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--dark);
+  transition: color 0.25s ease;
+}
+
+/* hover del texto */
+.elementos:hover a {
+  color: var(--rose);
+}
+
+
+
+

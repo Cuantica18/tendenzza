@@ -1,0 +1,55 @@
+.footer{
+  background:linear-gradient(135deg,var(--rose),var(--rose-light));
+  margin-top:80px;
+  padding:50px 20px 30px;
+}
+
+.container{
+  max-width:1200px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(200px, 1fr));
+  gap:30px;
+  align-items:center;
+  text-align:center;
+}
+
+/* tendenzza */
+.brand h3{
+  font-family:"Playfair Display", serif;
+  font-size:1.8rem;
+  margin:0;
+  color:var(--dark);
+}
+
+.brand p{
+  margin:5px 0 0;
+  font-size:0.95rem;
+  color:var(--dark);
+}
+
+/* enlaces */
+.links{
+  list-style:none;
+  padding:0;
+  margin:0;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+.links a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
+
+/* si nos denuncian */
+.copy{
+  font-size:0.85rem;
+  color:var(--dark);
+  line-height:1.4;
+}
